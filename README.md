@@ -33,7 +33,7 @@ I build projects that combine useful interfaces with practical technology. I’m
   <img src="https://img.shields.io/badge/Gnani.ai-167C80?style=for-the-badge&logo=googleassistant&logoColor=white" alt="Gnani.ai" />
 </div>
 
-## 🌱 Featured project
+## ⭐ Featured projects
 
 ### [RAKSHA Voice](https://github.com/priyanshusingh-codes/raksha-voice)
 
@@ -44,6 +44,15 @@ A proposed disaster-safety companion that brings shelter information, alert cont
 - [View the source code](https://github.com/priyanshusingh-codes/raksha-voice)
 
 > Prototype note: alerts are simulated, shelter availability is not live, and family check-ins are not delivered to real contacts.
+
+### [Rail ETA Forecasting](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
+
+A train-delay and arrival-time prediction prototype developed for SIH 2026. It pairs a React frontend with a FastAPI machine-learning API using a Random Forest model.
+
+- [View the complete project](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
+- [Explore the ML model and API](https://github.com/priyanshusingh-codes/railpredict-ml)
+
+> Data note: railway inputs are simulated in the current prototype; predictions are not official live train information.
 
 <div align="center">
   <sub>Thanks for visiting my profile ✨</sub>
