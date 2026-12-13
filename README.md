@@ -14,14 +14,14 @@ I build projects that combine useful interfaces with practical technology. I’m
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center"><strong>📁 Projects</strong><br /><a href="https://github.com/priyanshusingh-codes?tab=repositories">Browse my repositories</a></td>
-      <td align="center"><strong>📈 Activity</strong><br /><a href="https://github.com/priyanshusingh-codes">View my contribution graph</a></td>
-      <td align="center"><strong>🧩 Languages</strong><br />JavaScript · Python · C</td>
-    </tr>
-  </table>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshusingh-codes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshusingh-codes&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
+</div>
+
 
 ## 🧰 Tools used
 
