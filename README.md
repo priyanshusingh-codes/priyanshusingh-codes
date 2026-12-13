@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:14532d&height=190&section=header&text=Priyanshu%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Building%20practical%20web%2C%20AI%20%26%20data%20projects&descAlignY=58&descSize=16" alt="Priyanshu Singh — building practical web, AI and data projects" />
+  <img src="https://raw.githubusercontent.com/priyanshusingh-codes/priyanshusingh-codes/main/profile-header.svg" alt="Priyanshu Singh — building practical web, AI and data projects" />
   <br />
   <a href="https://github.com/priyanshusingh-codes"><img src="https://img.shields.io/badge/GitHub-priyanshusingh--codes-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://raksha-voice-eksy7j90m-army-ants1.vercel.app/"><img src="https://img.shields.io/badge/Featured%20Project-RAKSHA%20Voice-238636?style=for-the-badge" alt="RAKSHA Voice live prototype" /></a>
