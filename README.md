@@ -14,12 +14,13 @@ I build projects that combine useful interfaces with practical technology. I’m
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshusingh-codes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshusingh-codes&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
+  <table>
+    <tr>
+      <td align="center"><strong>📁 Projects</strong><br /><a href="https://github.com/priyanshusingh-codes?tab=repositories">Browse my repositories</a></td>
+      <td align="center"><strong>📈 Activity</strong><br /><a href="https://github.com/priyanshusingh-codes">View my contribution graph</a></td>
+      <td align="center"><strong>🧩 Languages</strong><br />JavaScript · Python · C</td>
+    </tr>
+  </table>
 </div>
 
 ## 🧰 Tools used
@@ -29,6 +30,8 @@ I build projects that combine useful interfaces with practical technology. I’m
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Gnani.ai-167C80?style=for-the-badge&logo=googleassistant&logoColor=white" alt="Gnani.ai" />
 </div>
