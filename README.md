@@ -55,9 +55,7 @@ I also use small repositories to practice C programming, data structures, algori
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshusingh-codes&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
-</div>
+> The stats card reports commits, while GitHub’s contribution graph counts contributions such as commits, pull requests, and issues. These totals can differ. [View my GitHub contribution graph](https://github.com/priyanshusingh-codes).
 
 <div align="center">
   <sub>Thanks for visiting my profile ✨</sub>
