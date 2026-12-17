@@ -9,21 +9,33 @@
 
 ## 👋 About
 
-I build projects that combine useful interfaces with practical technology. I’m currently showcasing **RAKSHA Voice**, a mobile-friendly disaster-safety prototype created for HackOdisha 6.0 with Team Army Ants.
+I’m Priyanshu, a student developer building practical web, AI, and data projects. My recent work includes a voice-enabled disaster-safety prototype, a rail arrival-time forecasting dashboard, and foundational C and data-structures practice.
 
-## 📊 GitHub at a glance
+## 📌 What I’m building
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshusingh-codes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
-</div>
+### [RAKSHA Voice](https://github.com/priyanshusingh-codes/raksha-voice)
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshusingh-codes&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
-</div>
+A responsive disaster-safety web prototype created for HackOdisha 6.0 with Team Army Ants. Recent commits add Gnani speech APIs and LLM integration, Kendrapara shelter information with Google Maps directions, and layouts for desktop and mobile.
 
+- [Open the live prototype](https://raksha-voice-eksy7j90m-army-ants1.vercel.app/)
+- [Watch the demo](https://youtu.be/eLNh_p1Dlug)
 
-## 🧰 Tools used
+> Prototype note: alerts are simulated, shelter availability is not live, and family check-ins are not delivered to real contacts.
+
+### [Rail ETA Forecasting](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
+
+A train arrival and delay forecasting prototype. Commits show a React dashboard connected to an ML prediction flow, mobile responsiveness improvements, and dashboard data and components organized into separate files.
+
+- [Explore the frontend and project](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
+- [Explore the model and API](https://github.com/priyanshusingh-codes/railpredict-ml)
+
+> Data note: railway inputs are simulated in the current prototype; predictions are not official live train information.
+
+### [C and DSA practice](https://github.com/priyanshusingh-codes/C-Projects)
+
+I also use small repositories to practice C programming, data structures, algorithms, and Git workflows.
+
+## 🧰 Tools and technologies
 
 <div align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
@@ -36,26 +48,16 @@ I build projects that combine useful interfaces with practical technology. I’m
   <img src="https://img.shields.io/badge/Gnani.ai-167C80?style=for-the-badge&logo=googleassistant&logoColor=white" alt="Gnani.ai" />
 </div>
 
-## ⭐ Featured projects
+## 📊 GitHub at a glance
 
-### [RAKSHA Voice](https://github.com/priyanshusingh-codes/raksha-voice)
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshusingh-codes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+</div>
 
-A proposed disaster-safety companion that brings shelter information, alert context, voice interaction, family check-ins, and cached information together in a responsive web prototype.
-
-- [Open the live prototype](https://raksha-voice-eksy7j90m-army-ants1.vercel.app/)
-- [Watch the demo video](https://youtu.be/eLNh_p1Dlug)
-- [View the source code](https://github.com/priyanshusingh-codes/raksha-voice)
-
-> Prototype note: alerts are simulated, shelter availability is not live, and family check-ins are not delivered to real contacts.
-
-### [Rail ETA Forecasting](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
-
-A train-delay and arrival-time prediction prototype developed for SIH 2026. It pairs a React frontend with a FastAPI machine-learning API using a Random Forest model.
-
-- [View the complete project](https://github.com/priyanshusingh-codes/rail_eta_forecasting)
-- [Explore the ML model and API](https://github.com/priyanshusingh-codes/railpredict-ml)
-
-> Data note: railway inputs are simulated in the current prototype; predictions are not official live train information.
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshusingh-codes&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
+</div>
 
 <div align="center">
   <sub>Thanks for visiting my profile ✨</sub>
