@@ -57,6 +57,18 @@ I also use small repositories to practice C programming, data structures, algori
 
 > The stats card reports commits, while GitHub’s contribution graph counts contributions such as commits, pull requests, and issues. These totals can differ. [View my GitHub contribution graph](https://github.com/priyanshusingh-codes).
 
+## 🐍 Contribution snake
+
+<div align="center">
+  <img src="./github-snake.svg" alt="Animated snake moving through my GitHub contribution graph" />
+</div>
+
+## 🧊 3D contribution calendar
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" />
+</div>
+
 <div align="center">
   <sub>Thanks for visiting my profile ✨</sub>
 </div>
