@@ -51,11 +51,10 @@ I also use small repositories to practice C programming, data structures, algori
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshusingh-codes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh-codes&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+  <img src="./profile-stats.svg" alt="Public repositories, stars, followers, and top languages" />
 </div>
 
-> The stats card reports commits, while GitHub’s contribution graph counts contributions such as commits, pull requests, and issues. These totals can differ. [View my GitHub contribution graph](https://github.com/priyanshusingh-codes).
+> Language percentages are based on code size in my public, non-fork repositories. [View my GitHub contribution graph](https://github.com/priyanshusingh-codes).
 
 ## 🐍 Contribution snake
 
