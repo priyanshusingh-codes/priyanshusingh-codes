@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">GitHub statistics for Priyanshu Singh</title>
+<desc id="desc">365 commits, 2 pull requests, 0 issues, 0 reviews, and 14 repositories in the generated contribution summary.</desc>
+<rect width="720" height="300" rx="18" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="42" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="23" font-weight="700">GitHub at a glance</text>
+<g transform="translate(180 174)" fill="none" stroke="#30363d">
+<circle r="92" stroke-width="1"/><circle r="69" stroke-width="1"/><circle r="46" stroke-width="1"/><circle r="23" stroke-width="1"/>
+<path d="M0-100V100M-95-31L95 31M-59 81L59-81M-59-81L59 81M-95 31L95-31"/>
+</g>
+<polygon points="180,73 192,170 190,177 180,174 170,177 170,170" fill="#2f81f7" fill-opacity=".58" stroke="#58a6ff" stroke-width="2"/>
+<circle cx="180" cy="174" r="4" fill="#58a6ff"/>
+<g fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">
+<text x="180" y="65">COMMITS</text><text x="276" y="143">ISSUES</text><text x="239" y="277">PULL REQUESTS</text><text x="121" y="277">REVIEWS</text><text x="84" y="143">REPOS</text>
+</g>
+<g fill="#f0f6fc" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+<text x="180" y="91">365</text><text x="263" y="155">0</text><text x="222" y="256">2</text><text x="138" y="256">0</text><text x="98" y="155">14</text>
+</g>
+<text x="385" y="125" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Contribution totals from GitHub’s profile graph</text>
+<text x="385" y="157" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="14">Data refreshed by the profile workflow.</text>
+<text x="385" y="189" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">Counts reflect the latest generated summary.</text>
+</svg>
