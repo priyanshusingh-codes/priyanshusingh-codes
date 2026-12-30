@@ -50,11 +50,9 @@ I also use small repositories to practice C programming, data structures, algori
 
 ## 📊 GitHub at a glance
 
-<div align="center">
-  <img src="./profile-stats.svg" alt="Public repositories, stars, followers, and top languages" />
-</div>
-
-> Language percentages are based on code size in my public, non-fork repositories. [View my GitHub contribution graph](https://github.com/priyanshusingh-codes).
+- **Repositories:** [Browse my public projects](https://github.com/priyanshusingh-codes?tab=repositories)
+- **Contributions:** [View my contribution graph](https://github.com/users/priyanshusingh-codes/contributions)
+- **Featured work:** [RAKSHA Voice](https://github.com/priyanshusingh-codes/raksha-voice) · [Rail ETA Forecasting](https://github.com/priyanshusingh-codes/rail_eta_forecasting) · [C-Projects](https://github.com/priyanshusingh-codes/C-Projects)
 
 ## 🐍 Contribution snake
 
