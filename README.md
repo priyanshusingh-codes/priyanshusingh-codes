@@ -50,9 +50,15 @@ I also use small repositories to practice C programming, data structures, algori
 
 ## 📊 GitHub at a glance
 
-- **Repositories:** [Browse my public projects](https://github.com/priyanshusingh-codes?tab=repositories)
-- **Contributions:** [View my contribution graph](https://github.com/users/priyanshusingh-codes/contributions)
-- **Featured work:** [RAKSHA Voice](https://github.com/priyanshusingh-codes/raksha-voice) · [Rail ETA Forecasting](https://github.com/priyanshusingh-codes/rail_eta_forecasting) · [C-Projects](https://github.com/priyanshusingh-codes/C-Projects)
+<div align="center">
+  <a href="https://github.com/priyanshusingh-codes?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-Browse-238636?style=for-the-badge&logo=github" alt="Browse public repositories" /></a>
+  <a href="https://github.com/users/priyanshusingh-codes/contributions"><img src="https://img.shields.io/badge/Contributions-View%20calendar-8957e5?style=for-the-badge&logo=github" alt="View contribution calendar" /></a>
+  <a href="https://github.com/priyanshusingh-codes?tab=followers"><img src="https://img.shields.io/github/followers/priyanshusingh-codes?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/priyanshusingh-codes"><img height="165" src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" /></a>
+</div>
 
 ## 🐍 Contribution snake
 
