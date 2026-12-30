@@ -1,0 +1,30 @@
+name: GitHub Profile Stats
+
+on:
+  schedule:
+    - cron: "31 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Generate stats card
+        run: node .github/scripts/generate-profile-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit generated card
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-stats.svg
+          if git commit -m "Update GitHub profile stats"; then
+            git pull --rebase origin main
+            git push
+          fi
